@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% if page.app %}<link rel="icon" href="{{ '/assets/icons/' | append: page.app | append: '.png' | relative_url }}">{% endif %}
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="{{ '/' | relative_url }}">Mclean <span>App Studio</span></a>
+    <nav><a href="{{ '/' | relative_url }}#apps">Apps</a><a href="{{ '/contact/' | relative_url }}">Contact</a></nav>
+  </header>
+  {% if page.app %}{% assign a = site.data.apps | where: "path", page.app | first %}
+  <div class="apphead">
+    <img src="{{ '/assets/icons/' | append: a.path | append: '.png' | relative_url }}" alt="" width="56" height="56">
+    <div><a href="{{ '/apps/' | append: a.path | append: '/' | relative_url }}" class="appname">{{ a.name }}</a>
+      <nav class="appnav">
+        <a href="{{ '/apps/' | append: a.path | append: '/privacy/' | relative_url }}">Privacy</a>
+        <a href="{{ '/apps/' | append: a.path | append: '/support/' | relative_url }}">Support</a>
+        <a href="{{ '/apps/' | append: a.path | append: '/delete-account/' | relative_url }}">Delete your data</a>
+      </nav></div>
+  </div>{% endif %}
+  <main>{{ content }}</main>
+  <footer>© {{ 'now' | date: '%Y' }} {{ site.owner }}, trading as {{ site.title }} · {{ site.location }} ·
+    <a href="mailto:{{ site.email }}">{{ site.email }}</a></footer>
+</body>
+</html>

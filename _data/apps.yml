@@ -1,0 +1,17 @@
+# One entry per app. "path" is the folder under apps/.
+- name: Tributio
+  path: tributio
+  tagline: Tax and bookkeeping for UK holiday lets.
+  status: Coming soon
+- name: WildWatch
+  path: wildwatch
+  tagline: Discover, record and learn about the wildlife around you.
+  status: Android and iPhone
+- name: ShellE
+  path: shelle
+  tagline: Snail mark–recapture recording for field practicals.
+  status: Android and iPhone
+- name: What the Cat Dragged In
+  path: what-the-cat-dragged-in
+  tagline: Record the wildlife your cat brings home, for Cornwall Mammal Group.
+  status: Android and iPhone

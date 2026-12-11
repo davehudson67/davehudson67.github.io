@@ -1,0 +1,9 @@
+# Mclean App Studio – site settings. Change the email here and it updates every page.
+title: Mclean App Studio
+description: Small, careful apps for wildlife recording, science teaching and holiday-let owners.
+owner: Dave Hudson
+email: CONTACT_EMAIL_HERE
+location: United Kingdom
+markdown: kramdown
+permalink: pretty
+exclude: [README.md]
