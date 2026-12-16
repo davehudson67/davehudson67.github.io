@@ -7,7 +7,7 @@ title: Plant Alert privacy policy
 *Last updated: 16 December 2026*
 
 ## Who is responsible
-This app is part of the OneSTOP research project, run at the University of Exeter, which is responsible for the research data. The University's privacy information is at [exeter.ac.uk/dataprotection](https://www.exeter.ac.uk/about/oursite/dataprotection/).
+This app is part of the OneSTOP research project, run at the University of Exeter, which is responsible for the research data. The University's [privacy notice for research participants](https://www.exeter.ac.uk/about/oursite/privacy/research/) explains how it handles research data.
 
 ## What the survey collects
 | What | Why |
