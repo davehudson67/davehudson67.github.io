@@ -118,7 +118,9 @@ WildWatch may retrieve nearby bird records from eBird. Where this feature is use
 WildWatch uses BirdNET machine-learning models to identify bird sounds. BirdNET audio analysis in WildWatch is performed on the device.
 
 ### Plant Alert and the OneSTOP project
-Records you submit to the Sentinel Garden survey within WildWatch are shared with the OneSTOP invasive species research project at the University of Exeter, as described in the [Plant Alert privacy policy]({{ '/apps/plant-alert/privacy/' | relative_url }}).
+WildWatch can open the separate Plant Alert and land flatworm surveys run by the OneSTOP invasive species research project at the University of Exeter. Those surveys are completed in the Plant Alert app or on the OneSTOP survey websites, not in WildWatch, and what you submit there is covered by the [Plant Alert privacy policy]({{ '/apps/plant-alert/privacy/' | relative_url }}).
+
+To award WildPoints for a completed survey, WildWatch creates a one-time code linked to your WildWatch account and passes it to the survey when you open it. When a complete survey record arrives carrying that code, WildWatch adds the points to your account. Opening a survey without completing it does not share anything else about you.
 
 ## 4. Community sharing
 WildWatch does not automatically publish your private wildlife observations through its community-photo features.
