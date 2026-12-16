@@ -117,8 +117,8 @@ WildWatch may retrieve nearby bird records from eBird. Where this feature is use
 ### BirdNET
 WildWatch uses BirdNET machine-learning models to identify bird sounds. BirdNET audio analysis in WildWatch is performed on the device.
 
-### Sentinel Garden and the OneSTOP project
-Records you submit to the Sentinel Garden survey within WildWatch are shared with the OneSTOP invasive species research project at the University of Exeter, as described in the [Sentinel Garden privacy policy]({{ '/apps/sentinel-garden/privacy/' | relative_url }}).
+### Plant Alert and the OneSTOP project
+Records you submit to the Sentinel Garden survey within WildWatch are shared with the OneSTOP invasive species research project at the University of Exeter, as described in the [Plant Alert privacy policy]({{ '/apps/plant-alert/privacy/' | relative_url }}).
 
 ## 4. Community sharing
 WildWatch does not automatically publish your private wildlife observations through its community-photo features.

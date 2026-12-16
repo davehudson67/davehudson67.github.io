@@ -4,7 +4,7 @@ app: plant-alert
 title: Plant Alert
 ---
 # Plant Alert
-A short online survey for gardeners: report ornamental plants that are spreading or hard to control, so researchers can spot future invasive species early. Part of the OneSTOP project, funded by the European Union's Horizon programme.
+Help spot invasive garden plants before they spread. Record plants in your garden with a photo and location, get an identification suggestion from Pl@ntNet, and contribute to the OneSTOP invasive species research project, funded by the European Union's Horizon Europe programme. Available as an app and as a web survey. Previously called the Sentinel Garden Survey.
 
 - [Privacy policy](privacy/)
 - [Support](support/)

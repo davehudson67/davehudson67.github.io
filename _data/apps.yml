@@ -31,17 +31,10 @@
   released: false
   tagline: Field survey and reporting tools for ecological consultants.
   status: In development
-- name: Sentinel Garden
-  path: sentinel-garden
-  group: research
-  released: true
-  tagline: Spot invasive garden plants early, for the OneSTOP project.
-  status: Android and iPhone
-  contact: d.hudson2@exeter.ac.uk
 - name: Plant Alert
   path: plant-alert
   group: research
   released: true
-  tagline: Report garden plants that are spreading, for the OneSTOP project.
-  status: Web app
+  tagline: Spot invasive garden plants early, for the OneSTOP project.
+  status: Android, iPhone and web
   contact: d.hudson2@exeter.ac.uk

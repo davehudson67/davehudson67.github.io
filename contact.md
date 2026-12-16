@@ -8,4 +8,4 @@ Email **[{{ site.email }}](mailto:{{ site.email }})** with questions, problems o
 
 For What the Cat Dragged In records, you can also contact [Cornwall Mammal Group](https://www.cornwallmammalgroup.org/contact-us), which runs that project.
 
-For the research apps (Sentinel Garden and Plant Alert), contact the OneSTOP research team at [d.hudson2@exeter.ac.uk](mailto:d.hudson2@exeter.ac.uk).
+For the research apps (Plant Alert), contact the OneSTOP research team at [d.hudson2@exeter.ac.uk](mailto:d.hudson2@exeter.ac.uk).
