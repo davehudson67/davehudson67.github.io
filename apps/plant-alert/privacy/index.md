@@ -10,6 +10,7 @@ title: Plant Alert privacy policy
 This app is part of the OneSTOP research project, run at the University of Exeter, which is responsible for the research data. The University's [privacy notice for research participants](https://www.exeter.ac.uk/about/oursite/privacy/research/) explains how it handles research data.
 
 ## What the survey collects
+
 | What | Why |
 |---|---|
 | The plant species, a site name and the location you mark on the map | To map where ornamental plants are spreading |

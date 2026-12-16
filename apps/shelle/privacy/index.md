@@ -9,6 +9,7 @@ title: ShellE privacy policy
 ShellE is made by Dave Hudson, trading as Mclean App Studio, in the United Kingdom. Contact: [{{ site.email }}](mailto:{{ site.email }}).
 
 ## What ShellE stores
+
 | What | Why |
 |---|---|
 | The username, role and team letter you enter | To group records by team and show the leaderboard |

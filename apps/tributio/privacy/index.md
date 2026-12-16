@@ -9,6 +9,7 @@ title: Tributio privacy policy
 Tributio is made by Dave Hudson, trading as Mclean App Studio, in the United Kingdom. I am the data controller for the information you put into Tributio. Contact: [{{ site.email }}](mailto:{{ site.email }}).
 
 ## What Tributio stores
+
 | What | Why |
 |---|---|
 | Your email address and password (the password is stored only as a secure hash) | To create your account and sign you in |

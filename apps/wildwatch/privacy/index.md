@@ -9,6 +9,7 @@ title: WildWatch privacy policy
 WildWatch is made by Dave Hudson, trading as Mclean App Studio, in the United Kingdom. Contact: [{{ site.email }}](mailto:{{ site.email }}).
 
 ## What WildWatch stores
+
 | What | Why |
 |---|---|
 | Your email address, username, display name and chosen avatar | Your account, and how you appear in groups and leaderboards |

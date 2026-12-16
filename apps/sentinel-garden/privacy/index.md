@@ -10,6 +10,7 @@ title: Sentinel Garden privacy policy
 This app is part of the OneSTOP research project, run at the University of Exeter, which is responsible for the research data. The University's [privacy notice for research participants](https://www.exeter.ac.uk/about/oursite/privacy/research/) explains how it handles research data.
 
 ## What the app collects
+
 | What | Why |
 |---|---|
 | Plant records: species, date, photos and the location of your garden or the plant | Research on which garden plants are spreading |
