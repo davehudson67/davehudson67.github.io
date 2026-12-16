@@ -17,11 +17,11 @@
   <div class="apphead">
     <img src="{{ '/assets/icons/' | append: a.path | append: '.png' | relative_url }}" alt="" width="56" height="56">
     <div><a href="{{ '/apps/' | append: a.path | append: '/' | relative_url }}" class="appname">{{ a.name }}</a>
-      <nav class="appnav">
+      {% if a.released %}<nav class="appnav">
         <a href="{{ '/apps/' | append: a.path | append: '/privacy/' | relative_url }}">Privacy</a>
         <a href="{{ '/apps/' | append: a.path | append: '/support/' | relative_url }}">Support</a>
         <a href="{{ '/apps/' | append: a.path | append: '/delete-account/' | relative_url }}">Delete your data</a>
-      </nav></div>
+      </nav>{% else %}<span class="tag">{{ a.status }}</span>{% endif %}</div>
   </div>{% endif %}
   <main>{{ content }}</main>
   <footer>© {{ 'now' | date: '%Y' }} {{ site.owner }}, trading as {{ site.title }} · {{ site.location }} ·

@@ -1,17 +1,47 @@
 # One entry per app. "path" is the folder under apps/.
+# group: studio (run by Mclean App Studio) or research (University of Exeter research apps).
+# released: false hides the privacy/support/delete links until the app is ready.
 - name: Tributio
   path: tributio
+  group: studio
+  released: true
   tagline: Tax and bookkeeping for UK holiday lets.
   status: Coming soon
 - name: WildWatch
   path: wildwatch
+  group: studio
+  released: true
   tagline: Discover, record and learn about the wildlife around you.
   status: Android and iPhone
 - name: ShellE
   path: shelle
+  group: studio
+  released: true
   tagline: Snail mark–recapture recording for field practicals.
   status: Android and iPhone
 - name: What the Cat Dragged In
   path: what-the-cat-dragged-in
+  group: studio
+  released: true
   tagline: Record the wildlife your cat brings home, for Cornwall Mammal Group.
   status: Android and iPhone
+- name: EcoField
+  path: ecofield
+  group: studio
+  released: false
+  tagline: Field survey and reporting tools for ecological consultants.
+  status: In development
+- name: Sentinel Garden
+  path: sentinel-garden
+  group: research
+  released: true
+  tagline: Spot invasive garden plants early, for the OneSTOP project.
+  status: Android and iPhone
+  contact: d.hudson2@exeter.ac.uk
+- name: Plant Alert
+  path: plant-alert
+  group: research
+  released: true
+  tagline: Report garden plants that are spreading, for the OneSTOP project.
+  status: Web app
+  contact: d.hudson2@exeter.ac.uk
