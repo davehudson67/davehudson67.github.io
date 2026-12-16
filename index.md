@@ -1,9 +1,7 @@
 ---
 layout: default
 ---
-# Small apps that do one job well
-
-<p class="lead">Mclean App Studio is Dave Hudson's home for apps about wildlife, field science and running a holiday let. Each app has its own privacy policy, support page and a way to delete your data.</p>
+## Apps
 
 <div class="apps" id="apps">
 {% assign studio = site.data.apps | where: "group", "studio" %}{% for a in studio %}
