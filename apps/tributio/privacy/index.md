@@ -4,7 +4,7 @@ app: tributio
 title: Tributio privacy policy
 ---
 # Tributio privacy policy
-*Last updated: 11 December 2026*
+*Last updated: 17 December 2026*
 
 Tributio is made by Dave Hudson, trading as Mclean App Studio, in the United Kingdom. I am the data controller for the information you put into Tributio. Contact: [{{ site.email }}](mailto:{{ site.email }}).
 
@@ -25,6 +25,9 @@ No adverts, no advertising trackers, no selling or sharing your data for marketi
 
 ## Where it is kept
 Your data is stored with Supabase (database and private file storage) on servers in the European Union, protected so that only your signed-in account can read it. If crash reporting is switched on, crash details are sent to Sentry. These contain technical information only: no records, amounts, names or screenshots.
+
+## Subscriptions and payments
+If you subscribe, payment is taken by Apple (App Store) or Google (Google Play) under their own privacy policies. We never see your card or bank details. We receive only what we need to check that your subscription is active, such as its status, product and renewal date.
 
 ## Legal basis
 I use your information to provide the service you signed up for (contract). Crash reports rely on my legitimate interest in keeping the app working.

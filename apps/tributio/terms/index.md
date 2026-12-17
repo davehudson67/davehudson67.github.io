@@ -4,7 +4,7 @@ app: tributio
 title: Tributio terms of use
 ---
 # Tributio terms of use
-*Last updated: [date]*
+*Last updated: 17 December 2026*
 
 **1. Who we are.** Tributio is provided by Dave Hudson, trading as Mclean App Studio, in the United Kingdom ("we", "us"). Contact: [{{ site.email }}](mailto:{{ site.email }}).
 
@@ -22,7 +22,7 @@ We recommend you take advice from an accountant or chartered tax adviser if you 
 
 **5. Accuracy and changes in the law.** We aim to keep the app's guidance up to date, but tax rules change, sometimes with little notice. Where a rule in the app has a date, it reflects guidance at that date.
 
-**6. Subscription and cancellation.** Subscriptions are bought and managed through the Apple App Store or Google Play and are subject to their terms, including renewal, cancellation and refunds. [Free trial and price details.] Cancel in your store account settings at least 24 hours before renewal.
+**6. Subscription and cancellation.** Subscriptions are bought and managed through the Apple App Store or Google Play and are subject to their terms, including renewal, cancellation and refunds. The price and any free trial are shown in the store before you subscribe. Cancel in your store account settings at least 24 hours before renewal.
 
 **7. Our liability to you.**
 - Nothing in these terms affects your statutory rights, or limits our liability for death or personal injury caused by negligence, or for fraud.
