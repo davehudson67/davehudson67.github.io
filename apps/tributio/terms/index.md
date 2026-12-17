@@ -22,7 +22,7 @@ We recommend you take advice from an accountant or chartered tax adviser if you 
 
 **5. Accuracy and changes in the law.** We aim to keep the app's guidance up to date, but tax rules change, sometimes with little notice. Where a rule in the app has a date, it reflects guidance at that date.
 
-**6. Subscription and cancellation.** Subscriptions are bought and managed through the Apple App Store or Google Play and are subject to their terms, including renewal, cancellation and refunds. The price and any free trial are shown in the store before you subscribe. Cancel in your store account settings at least 24 hours before renewal.
+**6. Free trial, passes and refunds.** Tributio is free for 30 days. After that, adding records and using the tax tools for a property needs a tax year pass for that property, bought through the Apple App Store or Google Play. A pass covers one property for one tax year (6 April to 5 April), including preparing that year's return afterwards. It does not renew automatically. Your records stay viewable and exportable without a pass. Prices are shown in the store before you buy. Payments and refunds are handled by Apple or Google under their terms.
 
 **7. Our liability to you.**
 - Nothing in these terms affects your statutory rights, or limits our liability for death or personal injury caused by negligence, or for fraud.

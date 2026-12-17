@@ -26,8 +26,8 @@ No adverts, no advertising trackers, no selling or sharing your data for marketi
 ## Where it is kept
 Your data is stored with Supabase (database and private file storage) on servers in the European Union, protected so that only your signed-in account can read it. If crash reporting is switched on, crash details are sent to Sentry. These contain technical information only: no records, amounts, names or screenshots.
 
-## Subscriptions and payments
-If you subscribe, payment is taken by Apple (App Store) or Google (Google Play) under their own privacy policies. We never see your card or bank details. We receive only what we need to check that your subscription is active, such as its status, product and renewal date.
+## Purchases and payments
+If you buy a tax year pass, payment is taken by Apple (App Store) or Google (Google Play) under their own privacy policies. We never see your card or bank details. We receive only what we need to check which passes you have bought, such as the product, property, tax year and purchase date.
 
 ## Legal basis
 I use your information to provide the service you signed up for (contract). Crash reports rely on my legitimate interest in keeping the app working.
