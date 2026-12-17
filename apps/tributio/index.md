@@ -8,6 +8,7 @@ Tax and bookkeeping for UK holiday lets. Snap receipts, import Airbnb and Bookin
 
 Tributio is in testing and coming soon to Android and iPhone.
 
+- [Terms of use](terms/)
 - [Privacy policy](privacy/)
 - [Support](support/)
 - [Delete your account](delete-account/)
